@@ -15,7 +15,7 @@
   width: 100px;
 }
 .logo {
-  background-image: url("/Amazon-Symbol.jpg");
+  background-image: url("Amazon-Symbol.jpg");
   background-size: cover;
   height: 50px;
   width: 100px;
@@ -106,7 +106,7 @@ span {
   font-weight: 700;
 }
 .hero-section {
-  background-image: url("/Heroimage.jpg");
+  background-image: url("Heroimage.jpg");
   background-size: cover;
   height: 300px;
   display: flex;
@@ -192,7 +192,7 @@ ul a {
   align-items: center;
 }
 .logo {
-  background-image: url("/Amazon-Symbol.jpg");
+  background-image: url("Amazon-Symbol.jpg");
   background-size: cover;
   height: 50px;
   width: 100px;
